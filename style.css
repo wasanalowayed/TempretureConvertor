@@ -1,0 +1,91 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: rgba(188, 232, 190, 0.747);
+}
+
+.box{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#formField{
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+    justify-content: center; 
+    background-color: rgba(236, 236, 236, 0.747);
+    width: 500px;
+    height: 450px;
+    border-radius: 10px;
+    border: 2px solid rgb(108, 143, 131);
+}
+
+#formField h1{
+font-weight: bold;
+color: rgb(108, 143, 131);
+padding-bottom: 50px;
+}
+#formField h1 i{
+    padding-right: 30px;
+    font-size: 30px;
+    }
+
+#textBox{
+    width: 300px;
+    height: 40px;
+    font-size: 1.5em;
+    color: gray;
+    font-weight: bolder;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    padding-right: 15px;
+    text-align: center;
+
+}
+
+#formField input{
+margin-bottom: 30px;
+}
+
+#formField label{
+    padding-left: 10px;
+    font-size: 1.3em;
+    color: rgb(108, 107, 107);
+    font-weight: 600;
+}
+
+#btnConvert{
+    border: none;
+    margin: 10px;
+    width: 300px;
+    height: 40px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: 800;
+    background-color: rgb(157, 206, 190);
+    cursor: pointer;
+    font-size: 1.5em;
+    transition: ease 0.7ms;
+}
+
+#btnConvert:hover{
+    transform: scale(1.1);
+    background-color: rgb(108, 143, 131);
+}
+
+#result{
+    font-size: 1.6em;
+    font-weight: 600;
+    color: rgb(108, 143, 131);
+    padding-top: 20px;
+}
